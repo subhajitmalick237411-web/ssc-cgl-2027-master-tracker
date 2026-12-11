@@ -1,0 +1,24 @@
+{
+  "name": "SSC CGL 2027 Master Study Tracker",
+  "short_name": "CGL Tracker",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#102344",
+  "description": "Offline-first daily tracker for SSC CGL 2027 and M.A. English Literature.",
+  "icons": [
+    {
+      "src": "assets/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

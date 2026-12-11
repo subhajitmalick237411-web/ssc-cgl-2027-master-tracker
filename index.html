@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#102344"><meta name="description" content="Offline-first SSC CGL 2027 and M.A. English Literature daily study tracker."><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" href="assets/app-icon-192.png"><link rel="stylesheet" href="styles.css"><title>SSC CGL 2027 — Master Study Tracker</title>
+</head>
+<body>
+<div id="app">
+  <section id="auth" class="auth-wrap">
+    <div class="auth-card">
+      <img class="auth-logo" src="assets/daily-time-tracking-logo.png" alt="Daily Time Tracking logo"><p class="eyebrow">VANIVIKAS ACADEMY PRESENTS</p><h1>SSC CGL 2027</h1><p class="muted">MASTER STUDY TRACKER</p>
+      <div class="auth-tabs"><button class="tab active" data-auth="login">Sign in</button><button class="tab" data-auth="register">Create profile</button></div>
+      <form id="auth-form"><label>Username or email<input id="auth-user" autocomplete="username" required minlength="3" placeholder="Your username"></label><label>Password<input id="auth-pass" type="password" autocomplete="current-password" required minlength="6" placeholder="At least 6 characters"></label><button class="primary full" type="submit" id="auth-submit">Sign in</button></form>
+      <p class="tiny muted" id="auth-note">Your profile stays on this device. Add cloud settings later for secure cross-device sync.</p><p id="auth-error" class="error"></p>
+    </div>
+  </section>
+  <div id="workspace" class="hidden">
+    <aside class="sidebar"><div class="side-brand"><img class="side-logo" src="assets/daily-time-tracking-logo.png" alt="Daily Time Tracking logo"><div><b>MASTER TRACKER</b><small>SSC CGL 2027</small></div></div><nav id="nav"><button class="nav-item active" data-page="dashboard">▦ <span>Dashboard</span></button><button class="nav-item" data-page="today">☑ <span>Daily tracker</span></button><button class="nav-item" data-page="schedule">▤ <span>Full timetable</span></button><button class="nav-item" data-page="subjects">◷ <span>Subjects & syllabus</span></button><button class="nav-item" data-page="revision">↻ <span>Revision & mocks</span></button><button class="nav-item" data-page="journal">✎ <span>Study journal</span></button><button class="nav-item" data-page="backup">⇧ <span>Backup & settings</span></button></nav><div class="side-bottom"><span class="online-dot"></span><span id="connection-label">Offline-ready</span><button id="logout" class="logout">Sign out ↗</button></div></aside>
+    <main class="main"><header class="topbar"><button id="menu-toggle" class="icon-btn" aria-label="Menu">☰</button><div><div class="eyebrow" id="today-label">YOUR PREPARATION SPACE</div><h2 id="page-title">Dashboard</h2></div><div class="top-actions"><span class="date-chip" id="header-date"></span><div class="avatar" id="avatar">S</div></div></header>
+      <div id="page-content" class="content"></div>
+      <footer>Built for consistency · Your data belongs to you · <span id="save-status">Saved on this device</span></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast"></div>
+</div>
+<script src="app.js"></script>
+</body></html>
